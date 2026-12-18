@@ -26,3 +26,11 @@ CADA RAMA CON SU VENTANA
   vender en Amazon y eBay. Propuesta clara.
 
 Que encontremos foundation y que trademark acepte, ya veremos.
+
+## Licencia
+
+Licencia: doble licencia MIT o Apache-2.0, a elección de quien lo use. Todo el código empieza y termina en GitHub-voyagetrends-enterprise.
+
+Atribución: Voyagetrends.l.l.c. Gratificación y AI credits a quienes aporten con respeto a la casa.
+
+Feedback bienvenido: deja tu comentario o propuesta con respeto a la casa.
