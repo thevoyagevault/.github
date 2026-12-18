@@ -1,0 +1,28 @@
+TheVoyageVault by Voyagetrends
+
+Descubre lo íntimo de Voyagetrends mediante su vault.
+Lleva calidad de estilo. Convierte tu casa en un vault de
+elegancia, donde sientas brisas del océano y música de las
+aves. Todo en un solo lugar.
+
+NUESTROS PRINCIPIOS
+- Un logo, un propósito, una main, un tronco, una raíz,
+  una enterprise: voyagetrends-enterprise.
+- Voyage significa moda, estilo y clase. Trends significa
+  tendencias, mundo, viajes y descubrimientos.
+- La casa: Voyagetrends.l.l.c, un solo documento del estado
+  y el IRS.
+- El host y el dominio se marcan desde la casa.
+- Las dos consolas: Azure y Workspace.
+- Todo el código empieza y termina en
+  GitHub-voyagetrends-enterprise.
+
+CADA RAMA CON SU VENTANA
+- Shopify: home decor en el futuro, bajo la LLC en Stripe.
+- WordPress: Voyagetrends global.
+- Wix: TheShoreApp.
+- Whop: el studio, comunidades y games.
+- Amazon y eBay: las ventanas al mundo; cada una puede
+  vender en Amazon y eBay. Propuesta clara.
+
+Que encontremos foundation y que trademark acepte, ya veremos.
