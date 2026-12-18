@@ -18,10 +18,9 @@ NUESTROS PRINCIPIOS
   GitHub-voyagetrends-enterprise.
 
 CADA RAMA CON SU VENTANA
-- Shopify: home decor en el futuro, bajo la LLC en Stripe.
-- WordPress maneja Voyagetrends global: voyagetrends.com registrada en IONOS y la .digital registrada en Namecheap.
-- Wix: TheShoreApp.
-- Whop: el studio, comunidades y games.
+- El código de thevoyagevault es solo para esa organización y Shopify: thevoyagevault.com, home decor en el futuro, bajo la LLC en Stripe.
+- Voyagetrends.l.l.c-ltd: código para WordPress, que maneja Voyagetrends global: voyagetrends.com registrada en IONOS y la .digital registrada en Namecheap.
+- Esas dos tiendas en operación abren puertas a: TheShoreApp — Voyagetrends.net en Wix, y digital-shore — Voyagetrends.studio en Whop, con el studio, comunidades y games.
 - Amazon y eBay: las ventanas al mundo; cada una puede
   vender en Amazon y eBay. Propuesta clara.
 
