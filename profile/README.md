@@ -16,6 +16,7 @@ NUESTROS PRINCIPIOS
 - Las dos consolas: Azure y Workspace.
 - Todo el código empieza y termina en
   GitHub-voyagetrends-enterprise.
+- No se le mete a Shopify WordPress, ni a WordPress Shopify. Cada uno en su casa.
 
 CADA RAMA CON SU VENTANA
 - El código de thevoyagevault es solo para esa organización y Shopify: thevoyagevault.com, home decor en el futuro, bajo la LLC en Stripe.
