@@ -19,7 +19,7 @@ NUESTROS PRINCIPIOS
 
 CADA RAMA CON SU VENTANA
 - Shopify: home decor en el futuro, bajo la LLC en Stripe.
-- WordPress: Voyagetrends global.
+- WordPress maneja Voyagetrends global: voyagetrends.com registrada en IONOS y la .digital registrada en Namecheap.
 - Wix: TheShoreApp.
 - Whop: el studio, comunidades y games.
 - Amazon y eBay: las ventanas al mundo; cada una puede
